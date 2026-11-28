@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+frontend/dist/
+backend/dist/
+build/
+
+# Environment (sensitive)
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Internal docs & local dev scripts (tidak ikut ke repo publik)
+prd.md
+prompt_per_fase.md
+project_context.md
+.opencode/
+scripts/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.runtime*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Prisma
+backend/prisma/*.db
+
+# Docker
+docker-compose.override.yml

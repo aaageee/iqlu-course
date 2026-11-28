@@ -1,0 +1,14 @@
+**/node_modules
+**/dist
+**/.env
+**/.env.*
+.git
+.gitignore
+*.log
+README.md
+prd.md
+prompt_per_fase.md
+project_context.md
+render.yaml
+scripts/
+.opencode/

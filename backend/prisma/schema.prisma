@@ -1,0 +1,165 @@
+// Schema database — IQLU (Iqro Utlu)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  admin
+  teacher
+}
+
+enum Expertise {
+  arabic
+  quran
+  both
+}
+
+enum Program {
+  arabic
+  quran
+}
+
+enum Method {
+  online
+  offline_zone1
+  offline_zone2
+  offline_zone3_custom
+  offline_custom
+}
+
+enum PackageType {
+  santai
+  reguler
+  intensif
+}
+
+enum DistanceZone {
+  zone1
+  zone2
+  zone3
+}
+
+enum StudentStatus {
+  pending_price
+  pending_payment
+  active
+  inactive
+}
+
+enum PaymentStatus {
+  pending
+  confirmed
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  role         Role
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  teacher Teacher?
+
+  @@map("users")
+}
+
+model Teacher {
+  id        String    @id @default(uuid())
+  userId    String    @unique @map("user_id")
+  name      String
+  whatsapp  String
+  expertise Expertise
+  isActive  Boolean   @default(true) @map("is_active")
+  deletedAt DateTime? @map("deleted_at")
+
+  user     User         @relation(fields: [userId], references: [id])
+  students Student[]
+  sessions SessionLog[]
+
+  @@map("teachers")
+}
+
+model Package {
+  id                   String      @id @default(uuid())
+  name                 String
+  program              Program
+  method               Method
+  packageType          PackageType @map("package_type")
+  sessionsQuota        Int         @map("sessions_quota")
+  price                Int
+  teacherFeePerSession Int         @map("teacher_fee_per_session")
+  marginPerSession     Int         @map("margin_per_session")
+  isCustom             Boolean     @default(false) @map("is_custom")
+
+  students Student[]
+
+  @@map("packages")
+}
+
+model Student {
+  id                String        @id @default(uuid())
+  name              String
+  whatsapp          String
+  program           Program
+  method            Method
+  distanceZone      DistanceZone? @map("distance_zone")
+  packageId         String?       @map("package_id")
+  status            StudentStatus
+  remainingSessions Int           @default(0) @map("remaining_sessions")
+  teacherId         String?       @map("teacher_id")
+  preferredSchedule Json?         @map("preferred_schedule")
+  address           String?
+  kelurahan         String?
+  kecamatan         String?
+  city              String?
+  meetingLink       String?       @map("meeting_link")
+  createdAt         DateTime      @default(now()) @map("created_at")
+  deletedAt         DateTime?     @map("deleted_at")
+
+  package  Package?     @relation(fields: [packageId], references: [id])
+  teacher  Teacher?     @relation(fields: [teacherId], references: [id])
+  sessions SessionLog[]
+  payments Payment[]
+
+  @@index([status, deletedAt])
+  @@index([teacherId])
+  @@map("students")
+}
+
+model SessionLog {
+  id             String   @id @default(uuid())
+  studentId      String   @map("student_id")
+  teacherId      String   @map("teacher_id")
+  completedAt    DateTime @default(now()) @map("completed_at")
+  earnedHonor    Int      @map("earned_honor")
+  catatanProgres String   @map("catatan_progres")
+  isPaid         Boolean  @default(false) @map("is_paid")
+
+  student Student @relation(fields: [studentId], references: [id])
+  teacher Teacher @relation(fields: [teacherId], references: [id])
+
+  @@index([teacherId, completedAt])
+  @@index([isPaid])
+  @@map("sessions_log")
+}
+
+model Payment {
+  id          String        @id @default(uuid())
+  studentId   String        @map("student_id")
+  amount      Int
+  monthPeriod String        @map("month_period")
+  status      PaymentStatus @default(pending)
+  confirmedAt DateTime?     @map("confirmed_at")
+  confirmedBy String?       @map("confirmed_by")
+
+  student Student @relation(fields: [studentId], references: [id])
+
+  @@index([studentId, monthPeriod])
+  @@map("payments")
+}
