@@ -4,6 +4,7 @@ import Button from "../ui/Button";
 import BrandLogo from "../ui/BrandLogo";
 
 const LINKS = [
+  { href: "#tentang", label: "Tentang IQLU" },
   { href: "#pengajar", label: "Pengajar" },
   { href: "#paket", label: "Paket & Harga" },
   { href: "#faq", label: "FAQ" },

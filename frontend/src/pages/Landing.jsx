@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
 import Hero from "../components/sections/Hero";
+import About from "../components/sections/About";
 import Teachers from "../components/sections/Teachers";
 import Pricing from "../components/sections/Pricing";
 import Faq from "../components/sections/Faq";
@@ -40,6 +41,7 @@ export default function Landing() {
       <Navbar />
       <main className="flex-1">
         <Hero />
+        <About />
         <Teachers />
 
         {loadError ? (

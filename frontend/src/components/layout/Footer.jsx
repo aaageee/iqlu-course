@@ -18,6 +18,7 @@ export default function Footer() {
             Navigasi
           </p>
           <ul className="mt-4 space-y-2 text-ivory/80">
+            <li><a className="hover:text-gold" href="#tentang">Tentang IQLU</a></li>
             <li><a className="hover:text-gold" href="#pengajar">Profil Pengajar</a></li>
             <li><a className="hover:text-gold" href="#paket">Paket &amp; Harga</a></li>
             <li><a className="hover:text-gold" href="#faq">FAQ</a></li>
