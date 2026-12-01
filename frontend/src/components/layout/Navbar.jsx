@@ -5,7 +5,6 @@ import BrandLogo from "../ui/BrandLogo";
 
 const LINKS = [
   { href: "#pengajar", label: "Pengajar" },
-  { href: "#testimoni", label: "Testimoni" },
   { href: "#paket", label: "Paket & Harga" },
   { href: "#faq", label: "FAQ" },
   { href: "#daftar", label: "Pendaftaran" },

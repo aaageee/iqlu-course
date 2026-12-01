@@ -5,22 +5,22 @@ import Badge from "../ui/Badge";
 
 const TEACHERS = [
   {
-    name: "Ustadz Ahmad Fauzi",
-    title: "Lc. — Bahasa Arab",
-    expertise: "Bahasa Arab",
-    bio: "Mengajar bahasa Arab untuk karyawan, mahasiswa, dan pemilik usaha. Fokus percakapan sehari-hari dan membaca teks.",
-    initials: "AF",
+    name: "Laila Mardhiyah, S.Pd.",
+    title: "Pengajar Bahasa Arab & Al-Qur'an",
+    expertise: "Bahasa Arab & Al-Qur'an",
+    bio: "Lulusan Institut Muslim Cendekia Sukabumi (STIBA Ar-Raayah), terbiasa mengajar anak-anak, remaja, dan dewasa.",
+    initials: "LM",
     icon: BookOpen,
-    focus: ["Percakapan", "Nahwu & Sharaf", "Teks klasik"],
+    focus: ["Anak-anak", "Remaja", "Dewasa"],
   },
   {
-    name: "Ustadzah Fatimah Az-Zahra",
-    title: "S.Pd. — Al-Qur'an",
+    name: "Hana Muthmainnah, S.Ag.",
+    title: "Pengajar Al-Qur'an",
     expertise: "Al-Qur'an",
-    bio: "Mengajar tahsin untuk pemula dan orang dewasa yang ingin memperbaiki bacaan. Terbiasa dengan murid yang malu karena bacaannya belum lancar.",
-    initials: "FA",
+    bio: "Terbiasa mengajar Al-Qur'an untuk anak-anak dan remaja.",
+    initials: "HM",
     icon: GraduationCap,
-    focus: ["Tahsin", "Tajwid", "Hafalan"],
+    focus: ["Anak-anak", "Remaja"],
   },
 ];
 
@@ -30,7 +30,7 @@ export default function Teachers() {
       <SectionHeading
         eyebrow="Pengajar"
         title="Guru yang akan mengajar Anda"
-        description="Dua pengajar tetap untuk Bahasa Arab dan Al-Qur'an. Guru tambahan ditunjuk sesuai program dan jam yang Anda pilih."
+        description="Pengajar Bahasa Arab dan Al-Qur'an yang membimbing sesuai tingkat kemampuan murid."
       />
 
       <div className="mt-12 grid gap-6 md:grid-cols-2">

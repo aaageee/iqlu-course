@@ -16,20 +16,20 @@ const DEMO_PACKAGES = [
 
 let demoTeachers = [
   {
-    id: "t-fatimah",
-    name: "Ustadzah Fatimah Az-Zahra",
+    id: "t-laila",
+    name: "Laila Mardhiyah, S.Pd.",
+    whatsapp: "6281234000001",
+    expertise: "both",
+    isActive: true,
+    user: { email: "laila@kursus.com" },
+  },
+  {
+    id: "t-hana",
+    name: "Hana Muthmainnah, S.Ag.",
     whatsapp: "6281234000002",
     expertise: "quran",
     isActive: true,
-    user: { email: "fatimah@kursus.com" },
-  },
-  {
-    id: "t-ahmad",
-    name: "Ustadz Ahmad Fauzi",
-    whatsapp: "6281234000001",
-    expertise: "arabic",
-    isActive: true,
-    user: { email: "ahmad@kursus.com" },
+    user: { email: "hana@kursus.com" },
   },
 ];
 
@@ -60,7 +60,7 @@ let demoStudents = [
     meetingLink: "https://meet.google.com/hendra-arabic",
     preferredSchedule: { days: ["Sabtu"], timeRange: "Pagi (08.00–10.00)" },
     package: DEMO_PACKAGES.find((p) => p.id === "pkg-a-on-r"),
-    teacher: { id: "t-ahmad", name: "Ustadz Ahmad Fauzi" },
+    teacher: { id: "t-laila", name: "Laila Mardhiyah, S.Pd." },
   },
   {
     id: "s-rina",
@@ -73,7 +73,7 @@ let demoStudents = [
     meetingLink: "https://meet.google.com/abc-defg-hij",
     preferredSchedule: { days: ["Selasa", "Kamis"], timeRange: "Sore (15.00–17.00)" },
     package: DEMO_PACKAGES.find((p) => p.id === "pkg-q-on-i"),
-    teacher: { id: "t-fatimah", name: "Ustadzah Fatimah Az-Zahra" },
+    teacher: { id: "t-hana", name: "Hana Muthmainnah, S.Ag." },
   },
   {
     id: "s-budi",
@@ -94,7 +94,7 @@ let demoLogs = [
     id: "log-1",
     studentId: "s-rina",
     studentName: "Rina",
-    teacherId: "t-fatimah",
+    teacherId: "t-hana",
     completedAt: new Date().toISOString(),
     catatanProgres: "Tajwid makin rapi, lanjut latihan mad.",
     earnedHonor: 55000,
@@ -104,7 +104,7 @@ let demoLogs = [
     id: "log-2",
     studentId: "s-rina",
     studentName: "Rina",
-    teacherId: "t-fatimah",
+    teacherId: "t-hana",
     completedAt: new Date().toISOString(),
     catatanProgres: "Makhraj huruf ra dan lam sudah benar.",
     earnedHonor: 55000,
@@ -114,7 +114,7 @@ let demoLogs = [
     id: "log-3",
     studentId: "s-hendra",
     studentName: "Hendra",
-    teacherId: "t-ahmad",
+    teacherId: "t-laila",
     completedAt: new Date().toISOString(),
     catatanProgres: "Percakapan harian lancar, lanjut fi'il madhi.",
     earnedHonor: 82000,

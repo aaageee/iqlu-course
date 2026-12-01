@@ -6,8 +6,12 @@ import { WA_CS } from "../../lib/constants";
 
 const FAQ = [
   {
-    q: "Saya belum bisa membaca huruf hijaiyah. Bisa ikut?",
-    a: "Bisa. Materi dimulai dari level Anda, termasuk pengenalan huruf dan bacaan dasar. Guru menyesuaikan kecepatan dengan kemampuan Anda.",
+    q: "Apakah bisa mengajar fleksibel?",
+    a: "Untuk waktu bisa disesuaikan antara murid dan guru. Adapun jika ada halangan baik murid atau guru bisa dikomunikasikan sesuai dengan SOP yang berlaku.",
+  },
+  {
+    q: "Apakah bisa mengajar untuk pemula?",
+    a: "Ya bisa, kursus ini terbuka bagi siapa saja yang mau belajar bahasa Arab atau Al-Qur'an dari awal. Akan dilakukan placement test terlebih dahulu untuk menentukan materi yang sesuai untuk murid.",
   },
   {
     q: "Bagaimana jadwal ditentukan?",
@@ -16,14 +20,6 @@ const FAQ = [
   {
     q: "Bagaimana cara membayar?",
     a: "Transfer ke rekening BSI yang tertera setelah pendaftaran. Setelah transfer, balas pesan WhatsApp dari nomor resmi kami dengan foto bukti. Admin mengaktifkan kuota setelah verifikasi.",
-  },
-  {
-    q: "Kalau sesi tidak terpakai, apakah hangus?",
-    a: "Ya. Kuota dihitung per bulan dan tidak berpindah ke bulan berikutnya. Karena itu, pilih jumlah sesi yang realistis dengan jadwal Anda.",
-  },
-  {
-    q: "Kelas offline di luar kota, bisa?",
-    a: "Bisa, selama ada guru di wilayah Anda. Biaya menyesuaikan jarak, mulai dari Rp400.000 per bulan. Isi kelurahan, kecamatan, dan kota di form, atau chat CS untuk memastikan ketersediaan guru.",
   },
   {
     q: "Apakah ada kelas grup?",

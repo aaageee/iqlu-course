@@ -3,7 +3,6 @@ import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
 import Hero from "../components/sections/Hero";
 import Teachers from "../components/sections/Teachers";
-import Testimonials from "../components/sections/Testimonials";
 import Pricing from "../components/sections/Pricing";
 import Faq from "../components/sections/Faq";
 import Registration from "../features/registration/Registration";
@@ -42,7 +41,6 @@ export default function Landing() {
       <main className="flex-1">
         <Hero />
         <Teachers />
-        <Testimonials />
 
         {loadError ? (
           <div className="mx-auto w-full max-w-6xl px-5 pt-10 md:px-8">
