@@ -14,24 +14,24 @@ export default function Footer() {
         </div>
 
         <div className="text-sm">
-          <p className="font-display text-xs font-extrabold uppercase tracking-[0.18em] text-brand">
+          <p className="font-display text-xs font-extrabold uppercase tracking-[0.18em] text-gold">
             Navigasi
           </p>
           <ul className="mt-4 space-y-2 text-ivory/80">
-            <li><a className="hover:text-brand" href="#pengajar">Profil Pengajar</a></li>
-            <li><a className="hover:text-brand" href="#testimoni">Testimoni</a></li>
-            <li><a className="hover:text-brand" href="#paket">Paket &amp; Harga</a></li>
-            <li><a className="hover:text-brand" href="#faq">FAQ</a></li>
-            <li><a className="hover:text-brand" href="#daftar">Pendaftaran</a></li>
+            <li><a className="hover:text-gold" href="#pengajar">Profil Pengajar</a></li>
+            <li><a className="hover:text-gold" href="#testimoni">Testimoni</a></li>
+            <li><a className="hover:text-gold" href="#paket">Paket &amp; Harga</a></li>
+            <li><a className="hover:text-gold" href="#faq">FAQ</a></li>
+            <li><a className="hover:text-gold" href="#daftar">Pendaftaran</a></li>
           </ul>
         </div>
 
         <div className="text-sm">
-          <p className="font-display text-xs font-extrabold uppercase tracking-[0.18em] text-brand">
+          <p className="font-display text-xs font-extrabold uppercase tracking-[0.18em] text-gold">
             Kontak
           </p>
           <p className="mt-4 flex items-center gap-2 text-ivory/80">
-            <MessageCircle size={16} strokeWidth={1.75} className="text-brand" aria-hidden="true" />
+            <MessageCircle size={16} strokeWidth={1.75} className="text-gold" aria-hidden="true" />
             WhatsApp admin (jam 08.00–20.00)
           </p>
           <p className="mt-2 text-ivory/70">

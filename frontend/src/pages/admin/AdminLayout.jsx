@@ -37,9 +37,9 @@ function SidebarContent({ onNavigate }) {
               to={link.to}
               onClick={onNavigate}
               className={({ isActive }) =>
-                `flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium transition-colors ${
+                `flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-semibold transition-colors ${
                   isActive
-                    ? "bg-brand text-white shadow-sm"
+                    ? "bg-gold text-brand-dark shadow-sm"
                     : "text-ivory/75 hover:bg-white/10 hover:text-white"
                 }`
               }

@@ -38,7 +38,7 @@ function PackageCard({ pkg, program, onSelect }) {
         <h3 className="font-display text-2xl font-extrabold text-brand-dark">
           {pkg.name.split("—").pop().trim()}
         </h3>
-        <span className="rounded-full bg-ivory-deep px-2.5 py-0.5 text-xs font-bold text-gold-ink">
+        <span className="rounded-full bg-gold-soft px-2.5 py-0.5 text-xs font-bold text-brand-dark">
           {pkg.sessionsQuota} sesi
         </span>
       </div>
@@ -168,9 +168,9 @@ export default function Pricing({ packages = [], loading = false, onSelect }) {
           ))}
         </div>
       ) : methodKey === "offline" ? (
-        <div className="mx-auto mt-12 max-w-2xl rounded-2xl border-2 border-brand/40 bg-white p-7 shadow-card md:p-8">
+        <div className="mx-auto mt-12 max-w-2xl rounded-2xl border-2 border-gold bg-white p-7 shadow-card md:p-8">
           <div className="flex items-start gap-4">
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-ivory-deep text-brand">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gold-soft text-brand-dark">
               <MessageCircle size={20} strokeWidth={2} aria-hidden="true" />
             </span>
             <div>

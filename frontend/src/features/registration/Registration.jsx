@@ -378,7 +378,7 @@ export default function Registration({ packages = [], prefill }) {
                       }`}
                     >
                       {isFeatured ? (
-                        <span className="absolute -top-2 right-3 rounded-full bg-brand px-2 py-0.5 text-[10px] font-bold text-white">
+                        <span className="absolute -top-2 right-3 rounded-full border border-brand-dark/15 bg-gold px-2 py-0.5 text-[10px] font-bold text-brand-dark">
                           Populer
                         </span>
                       ) : null}

@@ -42,7 +42,7 @@ export default function Teachers() {
               key={teacher.name}
               className="flex flex-col gap-5 rounded-2xl border border-line/70 bg-white p-6 shadow-card sm:flex-row sm:items-start md:p-7"
             >
-              <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl border-2 border-brand/30 bg-ivory-deep font-display text-2xl font-black text-brand">
+              <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl border-2 border-gold bg-gold-soft font-display text-2xl font-black text-brand-dark">
                 {teacher.initials}
               </div>
 

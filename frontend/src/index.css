@@ -1,23 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand: #ff7a00;
-  --color-brand-dark: #2b2b2b;
-  --color-brand-hover: #e56a00;
-  --color-gold: #ff8c1a;
-  --color-gold-soft: #ffe4c7;
-  --color-gold-ink: #c85a00;
-  --color-ivory: #fffcf8;
-  --color-ivory-deep: #fff3e6;
-  --color-ink: #2b2b2b;
-  --color-ink-muted: #5c5c5c;
-  --color-line: #eadfce;
+  --color-brand: #172b4d;
+  --color-brand-dark: #0f1e36;
+  --color-brand-hover: #223d6b;
+  --color-gold: #f7d668;
+  --color-gold-soft: #fef4cc;
+  --color-gold-ink: #7a5800;
+  --color-ivory: #fffdf7;
+  --color-ivory-deep: #fdf6dc;
+  --color-ink: #14233c;
+  --color-ink-muted: #526077;
+  --color-line: #e5dec9;
 
   --font-display: "Nunito", ui-sans-serif, system-ui, sans-serif;
   --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 
-  --shadow-card: 0 1px 3px rgb(43 43 43 / 0.06), 0 12px 32px -16px rgb(255 122 0 / 0.14);
-  --shadow-lift: 0 4px 10px rgb(43 43 43 / 0.08), 0 24px 48px -20px rgb(255 122 0 / 0.28);
+  --shadow-card: 0 1px 3px rgb(15 30 54 / 0.06), 0 12px 32px -16px rgb(23 43 77 / 0.14);
+  --shadow-lift: 0 4px 12px rgb(15 30 54 / 0.1), 0 24px 48px -20px rgb(15 30 54 / 0.25);
 }
 
 @layer base {
@@ -30,8 +30,8 @@
   }
 
   ::selection {
-    background: var(--color-gold-soft);
-    color: var(--color-ink);
+    background: var(--color-gold);
+    color: var(--color-brand-dark);
   }
 }
 
