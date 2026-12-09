@@ -9,7 +9,7 @@ export const BANK = {
 };
 
 // Nomor CS untuk pertanyaan kelas offline (ganti dengan nomor asli)
-export const WA_CS = "6281234567890";
+export const WA_CS = "62895403273689";
 
 export const PROGRAMS = [
   { value: "quran", label: "Al-Qur'an", description: "Tahsin, tajwid, dan hafalan dengan pendampingan personal." },
